@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'sha256-ybRnNei4wBcUtJaWCj2KYRTbwwhKFIbFuWdNu99mZ/Y='; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
   <title>PranaraLand | Portal</title>
   <style>
     * { box-sizing: border-box; }
@@ -46,6 +46,7 @@
     }
     @keyframes zoom-out { from { transform: scale(1.14); } to { transform: scale(1); } }
     @media (prefers-reduced-motion: reduce) { .facade { animation: none; } }
+    .portal-security { display:flex; align-items:center; gap:7px; margin:18px 0 0; font-size:12px; line-height:1.5; color:#fff; text-shadow:0 1px 4px #142433; }
   </style>
 </head>
 <body>
@@ -62,6 +63,7 @@
         <a class="portal-card" href="https://pranara-crs.bright-flint-7504.chatgpt.site"><strong>CRS <span aria-hidden="true">→</span></strong><small>Creative &amp; Research Studio</small></a>
         <a class="portal-card" href="/Crc"><strong>CRC <span aria-hidden="true">→</span></strong><small>Craft &amp; Construction</small></a>
       </nav>
+      <small class="portal-security" title="Kebijakan keamanan halaman portal memblokir skrip dan pengiriman formulir."><svg aria-hidden="true" width="16" height="18" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2 3 5.5V12c0 5.5 4 9 9 12 5-3 9-6.5 9-12V5.5Z"/><path d="m8 12 3 3 5-6"/></svg>Portal PranaraLand · Proteksi CSP</small>
     </div>
   </main>
 </body>
